@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and the original sources listed in data/raw/."
+title: "IB vs Cambridge IGCSE/A Level penetration in Africa: a data project"
+authors:
+  - family-names: Nuru
+    given-names: Bashir
+license: MIT
+date-released: 2026-12-12

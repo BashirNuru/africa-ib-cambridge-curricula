@@ -1,0 +1,5 @@
+country,schools_listed,ib_curriculum,british_curriculum,american_curriculum,cambridge_igcse,cambridge_a_level,cambridge_as_level,source,source_url,source_date,retrieved_utc,data_quality,notes
+Kenya,79,16,64,9,42,36,19,doris.school directory,https://www.doris.school/international-schools/kenya,2026-11-17 (page 'last updated'),2026-12-12,third-party directory,IGCSE and A Level sub-pages dated 2026-12-07 agree (42 and 36); page also says British 47 in another box
+Nigeria,90,6,80,15,53,,,doris.school directory,https://www.doris.school/international-schools/nigeria,2026-11-17 (page 'last updated'),2026-12-12,third-party directory,A Level count not shown; fetch-service copy from 2026-12-10
+Egypt,143,46,83,69,63,38,,doris.school directory,https://www.doris.school/international-schools/egypt,2026-11-17 (page 'last updated'),2026-12-12,third-party directory,Fetch-service copy from 2026-12-12
+South Africa,90,10,31,5,,,,doris.school directory,https://www.doris.school/international-schools/south-africa,2026-12-03 (page 'last updated'),2026-12-12,third-party directory,IGCSE/A Level counts not shown
